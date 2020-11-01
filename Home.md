@@ -1,0 +1,1 @@
+https://99designs.com/blog/engineering/on-demand-image-thumbnailing-with-thumbor/
